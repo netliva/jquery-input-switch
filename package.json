@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "scss-build": "node-sass src/scss -o src/css",
-    "scss-watch": "node-sass --watch src/scss -o src/css"
+    "scss-build": "sass --no-source-map src/scss:src/css",
+    "scss-watch": "sass --watch --no-source-map src/scss:src/css"
   },
   "repository": {
     "type": "git",
@@ -31,6 +31,6 @@
     "jquery": "^3.4.1"
   },
   "devDependencies": {
-    "node-sass": "^9.0.0"
+    "sass": "^1.109.0"
   }
 }
